@@ -110,6 +110,9 @@ artifacts:
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -173,6 +176,9 @@ artifacts:
   kin/score-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   marketplaces/workday-report-writer-marketplaces.yml:
     method: searched
     evidence: declared in the artifact
@@ -218,6 +224,30 @@ artifacts:
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   overlays/workday-report-writer-agentdefinition-api-certification-overlay.yaml:
     method: derived
+    evidence: declared in the artifact
+  overlays/workday-report-writer-agentdefinition-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/workday-report-writer-buckets-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/workday-report-writer-custom-reports-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/workday-report-writer-data-change-tasks-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/workday-report-writer-data-sources-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/workday-report-writer-datasets-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/workday-report-writer-query-execution-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/workday-report-writer-tables-api-phrasing-overlay.yaml:
+    method: generated
     evidence: declared in the artifact
   plans/workday-report-writer-plans-pricing.yml:
     method: generated

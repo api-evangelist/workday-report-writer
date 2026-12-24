@@ -100,6 +100,12 @@ The data models the API reads and writes.
 
 - [Workday Prism Analytics Table Schema](https://apis.io/schemas/workday-report-writer/workday-report-writer-prism-table/)
 
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Workday Report Writer Context](https://apis.io/jsonld/workday-report-writer/workday-report-writer-context/)
+
 #### Collections (19)
 
 Postman and Open Collection request collections.
@@ -124,11 +130,26 @@ Postman and Open Collection request collections.
 - [Workday Report Writer Workday Prism Analytics Buckets Query Execution API](https://apis.io/collections/workday-report-writer/postman-workday-report-writer-query-execution-api/)
 - [Workday Report Writer Workday Prism Analytics Buckets Tables API](https://apis.io/collections/workday-report-writer/postman-workday-report-writer-tables-api/)
 
-#### Governance rules (1)
+#### Overlays (9)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Workday Report Writer Agentdefinition Api Certification Overlay](https://apis.io/overlays/workday-report-writer/workday-report-writer-agentdefinition-api-certification-overlay/)
+- [Workday Report Writer Agentdefinition Api Phrasing Overlay](https://apis.io/overlays/workday-report-writer/workday-report-writer-agentdefinition-api-phrasing-overlay/)
+- [Workday Report Writer Buckets Api Phrasing Overlay](https://apis.io/overlays/workday-report-writer/workday-report-writer-buckets-api-phrasing-overlay/)
+- [Workday Report Writer Custom Reports Api Phrasing Overlay](https://apis.io/overlays/workday-report-writer/workday-report-writer-custom-reports-api-phrasing-overlay/)
+- [Workday Report Writer Data Change Tasks Api Phrasing Overlay](https://apis.io/overlays/workday-report-writer/workday-report-writer-data-change-tasks-api-phrasing-overlay/)
+- [Workday Report Writer Data Sources Api Phrasing Overlay](https://apis.io/overlays/workday-report-writer/workday-report-writer-data-sources-api-phrasing-overlay/)
+- [Workday Report Writer Datasets Api Phrasing Overlay](https://apis.io/overlays/workday-report-writer/workday-report-writer-datasets-api-phrasing-overlay/)
+- [Workday Report Writer Query Execution Api Phrasing Overlay](https://apis.io/overlays/workday-report-writer/workday-report-writer-query-execution-api-phrasing-overlay/)
+- [Workday Report Writer Tables Api Phrasing Overlay](https://apis.io/overlays/workday-report-writer/workday-report-writer-tables-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Workday Report Writer — jsonschema rules](https://apis.io/rules/workday-report-writer/workday-report-writer-jsonschema-spectral-rules/)
+- [Workday Report Writer API Rules](https://apis.io/rules/workday-report-writer/workday-report-writer-rules/)
 
 #### Security (3)
 
@@ -137,6 +158,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Workday Report Writer Authentication](https://apis.io/security/workday-report-writer/workday-report-writer-authentication/)
 - [Workday Report Writer Domain Security](https://apis.io/security/workday-report-writer/workday-report-writer-domain-security/)
 - [Workday Report Writer Trust Center](https://apis.io/security/workday-report-writer/workday-report-writer-trust-center/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Workday Report Writer Scopes](https://apis.io/scopes/workday-report-writer/workday-report-writer-scopes/)
 
 #### Plans and pricing (1)
 
@@ -162,7 +189,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.workday.com/)
 - [Documentation](https://community.workday.com/api)
-- [Getting started](https://doc.workday.com/reader/J1YvI9CYZUWl1U7_PSHyHA/KfHiRHLBJB0O63TxIyZCFA)
 - [API reference](https://community.workday.com/sites/default/files/file-hosting/productionapi/index.html)
 - [Support](https://www.workday.com/en-us/services/support.html)
 - [Blog](https://blog.workday.com/en-us/technology.html)
@@ -173,18 +199,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 51.4** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 52.2** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
-| Contract quality | 56.3 |
+| Contract quality | 61.3 |
 | Contract governance | 9.8 |
-| Operational transparency | 42.1 |
+| Operational transparency | 38.1 |
 | Developer ergonomics | 56.0 |
-| Access clarity | 47.4 |
+| Access clarity | 53.2 |
 
-**Agent readiness 27.9** — agent-aware
+**Agent readiness 27.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -209,8 +235,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/workday-report-writer/](https://apis.io/providers/workday-report-writer/).
 
